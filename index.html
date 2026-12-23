@@ -232,7 +232,7 @@ f.addEventListener('submit',function(e){
  if(!ok){status.textContent='';return;}
  var g=function(k){return f.elements[k].value.trim();};
  var body=['Name: '+g('fullname'),'Email: '+g('email'),'Country: '+g('country'),'Business: '+(g('business')||'-'),'Service: '+g('service'),'','Requirement:',g('message')].join('\n');
- location.href='mailto:dhiddipavankumar@gmail.com?subject='+encodeURIComponent('Website enquiry: '+g('service'))+'&body='+encodeURIComponent(body);
+ location.href='mailto:castudentpvi@gmail.com?subject='+encodeURIComponent('Website enquiry: '+g('service'))+'&body='+encodeURIComponent(body);
  status.textContent='Your email app should open with the enquiry ready to send. If nothing opens, please use the WhatsApp link on this page.';
 });
 })();
